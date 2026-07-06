@@ -2,6 +2,8 @@
 
 Integration layer bringing DiGi's analytical and environmental simulation capabilities into the Rhino CAD and Grasshopper visual scripting environment. It wraps building, HVAC, and solar calculation components for direct use in CAD workflows.
 
+* **Target Framework:** `net8.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki)
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
